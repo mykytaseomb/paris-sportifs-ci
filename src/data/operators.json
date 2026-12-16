@@ -209,7 +209,7 @@
   {
     "slug": "betwinner",
     "name": "BetWinner",
-    "rating": 3.7,
+    "rating": 3.4,
     "badge": "",
     "best_for": "Bonus 200 %",
     "logo": "/img/operators/betwinner.svg",
@@ -318,7 +318,7 @@
   {
     "slug": "paripesa",
     "name": "PariPesa",
-    "rating": 4.0,
+    "rating": 3.6,
     "badge": "Retraits rapides",
     "best_for": "Retraits rapides",
     "logo": "/img/operators/paripesa.svg",
@@ -343,7 +343,7 @@
     "products": [
       "Paris sportifs"
     ],
-    "lonaci": "Absent de la liste LONACI de 2023",
+    "lonaci": "Non agréé par la LONACI (licence de Curaçao)",
     "lonaci_status": "absent",
     "usp": "Retraits rapides via les options « Fast » d'Orange, MTN et Wave",
     "pros": [
@@ -358,9 +358,9 @@
     "url": "https://refpa3665.com/L?tag=d_6414740m_2170c_&site=6414740&ad=2170&r=fr",
     "url_apk": "https://refpa3665.com/L?tag=d_6414740m_2170c_&site=6414740&ad=2170&r=fr/mobile",
     "url_promo": "https://refpa3665.com/L?tag=d_6414740m_2170c_&site=6414740&ad=2170&r=fr/promo",
-    "verified": "09/11/2026",
+    "verified": "16/12/2026",
     "wagering": "Mise x5 en combinés de 3 sélections (cote 1,40 min.), 30 jours",
-    "app_note": "",
+    "app_note": "APK Android hors Play Store ; app iOS 273,8 Mo publiée sur l'App Store nigérian, introuvable sur l'App Store ivoirien",
     "sports": [
       "foot",
       "basket",
@@ -369,6 +369,18 @@
       "fifa",
       "des",
       "seka"
+    ],
+    "review_pros": [
+      "Bonus sport simple : 100 % jusqu'à 65 000 FCFA, mise x5 à cote 1,40",
+      "Orange Money et MTN MoMo en dépôt et en retrait",
+      "Plus de 50 sports et environ 30 000 événements en direct par mois selon les tests publiés",
+      "Chat en français 24 h/24"
+    ],
+    "review_cons": [
+      "Absent des listes d'opérateurs agréés par la LONACI",
+      "Application iPhone introuvable sur l'App Store ivoirien",
+      "Dépôts Wave ou Orange Money parfois non crédités selon des avis de joueurs",
+      "Retraits pouvant prendre 24 à 48 h aux heures de pointe"
     ]
   },
   {
@@ -388,7 +400,9 @@
     "min_dep_fcfa": 500,
     "payments": [
       "orange-money",
+      "mtn-momo",
       "moov-money",
+      "wave",
       "crypto"
     ],
     "devices": [
@@ -399,7 +413,7 @@
     "products": [
       "Paris sportifs"
     ],
-    "lonaci": "Agrément LONACI annoncé par l'opérateur",
+    "lonaci": "Agrément LONACI annoncé par plusieurs comparateurs, contesté par d'autres",
     "lonaci_status": "declare",
     "usp": "Trois offres de bienvenue, dont une sans dépôt",
     "pros": [
@@ -413,11 +427,23 @@
     "url": "https://refpa3665.com/L?tag=d_6414740m_2170c_&site=6414740&ad=2170&r=fr",
     "url_apk": "https://refpa3665.com/L?tag=d_6414740m_2170c_&site=6414740&ad=2170&r=fr/mobile",
     "url_promo": "https://refpa3665.com/L?tag=d_6414740m_2170c_&site=6414740&ad=2170&r=fr/promo",
-    "verified": "09/11/2026",
+    "verified": "16/12/2026",
     "wagering": "10 000 FCFA sans dépôt (5 000 sport + 5 000 casino), ou 1er pari assuré jusqu'à 20 000 FCFA",
-    "app_note": "",
+    "app_note": "App iOS 149,1 Mo (iOS 15.6+), APK Android sur le site",
     "sports": [
       "foot"
+    ],
+    "review_pros": [
+      "Offre sans dépôt de 10 000 FCFA (5 000 sport + 5 000 casino)",
+      "Application iPhone sur l'App Store ivoirien (149,1 Mo)",
+      "Environ 360 000 événements par an selon l'éditeur, dont 244 550 en direct",
+      "Société enregistrée à Abidjan (BETMOBILEMONEY CI SA)"
+    ],
+    "review_cons": [
+      "Statut LONACI contradictoire selon les sources",
+      "Conditions des bonus différentes d'un site à l'autre, à vérifier sur la page promotions",
+      "Note de 3,4/5 sur l'App Store ivoirien (385 avis)",
+      "Site officiel inaccessible lors de notre vérification (blocage Cloudflare)"
     ]
   },
   {
@@ -429,10 +455,10 @@
     "logo": "",
     "icon": "/img/operators/ic-akwabet.png",
     "logo_dark": false,
-    "bonus": "100 % sur le 1er dépôt (freebet)",
+    "bonus": "200 % du 1er dépôt en pari gratuit",
     "bonus_max": "20 000 FCFA",
     "bonus_max_fcfa": 20000,
-    "promo_code": "",
+    "promo_code": "AKWABA",
     "min_dep": "100 FCFA",
     "min_dep_fcfa": 100,
     "payments": [
@@ -448,7 +474,7 @@
     "products": [
       "Paris sportifs"
     ],
-    "lonaci": "Sous contrat LONACI selon l'opérateur",
+    "lonaci": "Agrément LONACI cité par la presse, numéro non publié sur le site",
     "lonaci_status": "declare",
     "usp": "Plateforme 100 % ivoirienne, mises dès 10 FCFA",
     "pros": [
@@ -463,18 +489,30 @@
     "url": "https://refpa3665.com/L?tag=d_6414740m_2170c_&site=6414740&ad=2170&r=fr",
     "url_apk": "https://refpa3665.com/L?tag=d_6414740m_2170c_&site=6414740&ad=2170&r=fr/mobile",
     "url_promo": "https://refpa3665.com/L?tag=d_6414740m_2170c_&site=6414740&ad=2170&r=fr/promo",
-    "verified": "09/11/2026",
-    "wagering": "Freebet non retirable, mise x6 en 7 jours, combinés de 5 matchs (cote 2 min., cote totale 25)",
-    "app_note": "",
+    "verified": "16/12/2026",
+    "wagering": "Pari gratuit non retirable, à miser 6 fois en 7 jours, combinés de 5 sélections (cote 2 min. chacune, cote totale 25)",
+    "app_note": "APK Android hors Play Store, pas d'application iPhone",
     "sports": [
       "foot"
     ],
-    "freebet": true
+    "freebet": true,
+    "review_pros": [
+      "Société ivoirienne (AKWABET S.A, RCCM ABJ-03-2023-B12-05660, siège à Cocody)",
+      "Mises dès 10 FCFA, recharge dès 100 FCFA",
+      "Orange Money, MTN MoMo, Moov Money et Wave",
+      "Service client par téléphone, WhatsApp et chat, avec un numéro fixe ivoirien"
+    ],
+    "review_cons": [
+      "Bonus quasi impossible à convertir : 6 fois en combinés de 5 matchs à cote 2 minimum",
+      "Pas d'application iPhone",
+      "Numéro d'agrément LONACI absent du site",
+      "Les conditions du bonus se contredisent (« cinq (6) fois »)"
+    ]
   },
   {
     "slug": "1win",
     "name": "1win",
-    "rating": 3.8,
+    "rating": 3.5,
     "badge": "Bonus casino",
     "best_for": "Bonus casino",
     "logo": "/img/operators/1win.png",
