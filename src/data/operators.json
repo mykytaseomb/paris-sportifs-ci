@@ -10,7 +10,7 @@
     "bonus": "200 % sur le 1er dépôt",
     "bonus_max": "130 000 FCFA",
     "bonus_max_fcfa": 130000,
-    "promo_code": "",
+    "promo_code": "ParisportifsCI",
     "min_dep": "≈ 650 FCFA",
     "min_dep_fcfa": 650,
     "payments": [
@@ -147,7 +147,7 @@
     "bonus": "200 % sur le 1er dépôt",
     "bonus_max": "130 000 FCFA",
     "bonus_max_fcfa": 130000,
-    "promo_code": "ml_3938415",
+    "promo_code": "ParisportifsCI",
     "min_dep": "300 FCFA",
     "min_dep_fcfa": 300,
     "payments": [
@@ -217,7 +217,7 @@
     "bonus": "200 % sur le 1er dépôt",
     "bonus_max": "130 000 FCFA",
     "bonus_max_fcfa": 130000,
-    "promo_code": "",
+    "promo_code": "ParisportifsCI",
     "min_dep": "600 FCFA",
     "min_dep_fcfa": 600,
     "payments": [
@@ -284,7 +284,7 @@
     "bonus": "Pas d'offre de bienvenue annoncée",
     "bonus_max": "",
     "bonus_max_fcfa": 0,
-    "promo_code": "",
+    "promo_code": "ParisportifsCI",
     "min_dep": "",
     "min_dep_fcfa": null,
     "payments": [],
@@ -326,7 +326,7 @@
     "bonus": "100 % sur le 1er dépôt",
     "bonus_max": "65 600 FCFA",
     "bonus_max_fcfa": 65600,
-    "promo_code": "",
+    "promo_code": "ParisportifsCI",
     "min_dep": "≈ 656 FCFA",
     "min_dep_fcfa": 656,
     "payments": [
@@ -395,7 +395,7 @@
     "bonus_max": "20 000 FCFA",
     "bonus_max_fcfa": 20000,
     "bonus_no_deposit": true,
-    "promo_code": "",
+    "promo_code": "ParisportifsCI",
     "min_dep": "500 FCFA",
     "min_dep_fcfa": 500,
     "payments": [
@@ -520,7 +520,7 @@
     "bonus": "500 % répartis sur 4 dépôts (casino)",
     "bonus_max": "",
     "bonus_max_fcfa": 0,
-    "promo_code": "",
+    "promo_code": "ParisportifsCI",
     "min_dep": "≈ 1 000 FCFA",
     "min_dep_fcfa": 1000,
     "payments": [
@@ -567,7 +567,7 @@
     "bonus": "Offre non vérifiée",
     "bonus_max": "",
     "bonus_max_fcfa": 0,
-    "promo_code": "",
+    "promo_code": "ParisportifsCI",
     "min_dep": "",
     "min_dep_fcfa": null,
     "payments": [],
