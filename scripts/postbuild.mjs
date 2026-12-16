@@ -10,7 +10,8 @@ const lines = ['# Généré automatiquement par scripts/postbuild.mjs', 'Options
   '# HTTP -> HTTPS (derrière Cloudflare : en-tête CF-Visitor, sans risque de boucle)',
   'RewriteCond %{HTTP:CF-Visitor} scheme\\W+http\\W*$ [NC]', 'RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,NE]',
   '# Pages sans barre finale -> avec barre finale',
-  'RewriteCond %{REQUEST_FILENAME} !-f', 'RewriteCond %{REQUEST_URI} !(\\.[a-z0-9]{2,5}|/)$ [NC]', 'RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1/ [R=301,L]', ''];
+  'RewriteCond %{REQUEST_FILENAME} !-f', 'RewriteCond %{REQUEST_URI} !(\\.[a-z0-9]{2,5}|/)$ [NC]', 'RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1/ [R=301,L]', '',
+  '# Variantes d\'URL utilisées dans le plan de liens', 'RewriteRule ^bonus-paris-sportifs/?$ https://%{HTTP_HOST}/bonus-paris-sportif/ [R=301,L]', 'RewriteRule ^applications-paris-sportifs/?$ https://%{HTTP_HOST}/application-paris-sportif/ [R=301,L]', ''];
 if (!indexable) lines.push('# PRÉPRODUCTION : tout le site en noindex (passer site.indexable à true dans meta.json au lancement)',
   '<IfModule mod_headers.c>', '  Header always set X-Robots-Tag "noindex, nofollow"', '</IfModule>', '');
 for (const o of ops) {
